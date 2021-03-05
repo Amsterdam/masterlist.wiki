@@ -1,3 +1,3 @@
-Welcome to the masterlist wiki!
+Welcome to the masterlist wiki! Below you find the most important documents:
 
-[roadmap](Roadmap-masterlist)
+1. The project [roadmap](Roadmap-masterlist) (in Dutch).
